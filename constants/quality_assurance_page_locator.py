@@ -1,0 +1,15 @@
+from selenium.webdriver.common.by import By
+
+SEE_ALL_QA_JOBS = (By.CSS_SELECTOR,"#page-head > div > div > div.col-12.col-lg-7.order-2.order-lg-1 > div > div > a")
+WAIT_QUALITY_ASSURANCE = (By.XPATH, "//*[@title='Quality Assurance']")
+QUALITY_ASSURANCE_TITLE = (By.CSS_SELECTOR,"#select2-filter-by-department-container")
+ISTANBUL_TURKEY_TITLE = (By.CSS_SELECTOR,"body > div.content-wrapper.list-page > div > div > div > div.filter-bar > div:nth-child(2) > div.filter-button.has-selected-filter.filter-button-mlp")
+JOBLIST =  (By.CSS_SELECTOR,"body > div.content-wrapper.list-page > div > div > div > div.postings-wrapper > div > div.posting-category-title.large-category-label")
+LOCATION = (By.CSS_SELECTOR,"body > div.content-wrapper.list-page > div > div > div > div.postings-wrapper > div > div.posting > a > div > span.sort-by-location.posting-category.small-category-label.location")
+CLICK_FILTER_BY_LOCATION = (By.CSS_SELECTOR,"body > div.content-wrapper.list-page > div > div > div > div.filter-bar > div:nth-child(2) > div.filter-button.filter-button-mlp")
+CLICK_FILTER_BY_TEAM = (By.CSS_SELECTOR,"body > div.content-wrapper.list-page > div > div > div > div.filter-bar > div:nth-child(3) > div.filter-button.filter-button-mlp")
+CLICK_ISTANBUL_TURKEY = (By.XPATH, "/html/body/span/span/span[2]/ul/li[2]")
+VIEW_ROLE_BUTTON = (By.CSS_SELECTOR,"a.btn.btn-navy.rounded.pt-2.pr-5.pb-2.pl-5")
+TITLE_JOB=(By.CSS_SELECTOR,"body > div.content-wrapper.list-page > div > div > div > div.postings-wrapper > div > div.posting > a")
+DROPDOWN_BUTTON = (By.CSS_SELECTOR,"body > div.content-wrapper.list-page > div > div > div > div.filter-bar > div:nth-child(2) > div.filter-button.has-selected-filter.filter-button-mlp")
+APPLY_BUTTON = (By.CSS_SELECTOR,"body > div.content-wrapper.list-page > div > div > div > div.postings-wrapper > div > div.posting > div")
